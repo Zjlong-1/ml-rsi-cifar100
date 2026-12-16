@@ -1,0 +1,8 @@
+# Keep byte-exact, SHA-256-verified evidence even on Windows.
+* text=auto eol=lf
+experiments/** -text
+protocol/** -text
+results/** -text
+*.svg text eol=lf
+*.csv whitespace=cr-at-eol
+*.html whitespace=cr-at-eol

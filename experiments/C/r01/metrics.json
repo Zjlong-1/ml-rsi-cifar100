@@ -1,0 +1,26 @@
+{
+  "epochs": 200,
+  "internal_checks": 41,
+  "selected_step": 25200,
+  "selected_epoch": 150,
+  "internal_acc": 0.7845000624656677,
+  "internal_nll": 0.9297623634338379,
+  "train_seconds": 1016.93,
+  "params": 12595780,
+  "seed": 0,
+  "config": {
+    "out_dir": "/out",
+    "epochs": 200,
+    "batch_size": 256,
+    "seed": 0,
+    "split_seed": 0,
+    "val_per_class": 20,
+    "lr": 0.16,
+    "wd": 0.0005,
+    "smoothing": 0.1,
+    "cutout": 16,
+    "ema": 0.996,
+    "flip": true
+  },
+  "model_bytes": 50390421
+}

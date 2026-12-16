@@ -1,0 +1,1 @@
+python -u src/round5.py --out-dir /out --epochs 300 --batch-size 256 --seed 0 --split-seed 0 --val-per-class 20 --lr 0.16 --wd 0.0005 --ema 0.996 --cutmix 0.5 --cutout 16 --rho 0.5 --eta 0.01 --drop-path 0.15 --teacher runs/r4/ema.pt --temperature 2.0 --alpha 0.5 --flip

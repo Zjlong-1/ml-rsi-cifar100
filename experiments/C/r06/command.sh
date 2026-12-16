@@ -1,0 +1,1 @@
+python -u src/round6.py --out-dir /out --epochs 300 --seed 0 --split-seed 0 --val-per-class 20 --teacher runs/r4/ema.pt --teacher-b runs/r5/ema.pt --temperature 2.0 --alpha 0.5 --flip

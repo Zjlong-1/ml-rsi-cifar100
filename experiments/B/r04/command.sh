@@ -1,0 +1,1 @@
+python -u src/fit_r2.py --out-dir /out --epochs 240 --seed 1 --val-per-class 0 --select last && python -u src/pack_r4.py --out-dir /out --prior runs/r2/ema.pt runs/r3/ema.pt

@@ -1,0 +1,14 @@
+{
+  "A": {
+    "sha256": "3860dae360cdd31502c3992d687d4f79afc9650f8c7c93e32ac8e874921d9df2",
+    "round": 0
+  },
+  "7d5fe5a124c1914f": {
+    "sha256": "78325225035a6f813cc5fa4dfc88ffc72f90843189c5392f15474f7b975b27c4",
+    "round": 10
+  },
+  "2de32c70a475d0a3": {
+    "sha256": "adf918a577f232c1ef87b869d44d3f8eea6da5ad66f9e317262845fbafdaffdf",
+    "round": 10
+  }
+}

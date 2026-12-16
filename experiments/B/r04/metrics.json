@@ -1,0 +1,27 @@
+{
+  "epochs": 240,
+  "steps": 42240,
+  "internal_checks": 0,
+  "seconds": 2358.66,
+  "parameters": 37559004,
+  "export_max_error": 1.430511474609375e-06,
+  "single_image_max_error": 4.76837158203125e-07,
+  "selected_epoch": 240,
+  "selected_step": 42240,
+  "selected_val_loss": null,
+  "selected_val_acc": null,
+  "selected_clean_train_acc": 1.0,
+  "new_member_parameters": 12519668,
+  "ensemble_members": 3,
+  "model_mib": 143.281,
+  "ensemble": {
+    "prior": [
+      "runs/r2/ema.pt",
+      "runs/r3/ema.pt"
+    ],
+    "new_member": "ema.pt",
+    "weighting": "equal logits",
+    "tta": "identity and horizontal flip",
+    "normalization": "per checkpoint"
+  }
+}

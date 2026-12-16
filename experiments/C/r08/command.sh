@@ -1,0 +1,1 @@
+python -u src/round8.py --out-dir /out --epochs 300 --seed 0 --split-seed 0 --val-per-class 20 --teacher runs/r4/ema.pt --flip

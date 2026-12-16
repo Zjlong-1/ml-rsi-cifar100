@@ -1,0 +1,1 @@
+python -u src/fit_r2.py --out-dir /out --epochs 240 --seed 0 --val-per-class 0 --select last

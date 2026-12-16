@@ -1,0 +1,1 @@
+python -u src/round4.py --out-dir /out --epochs 300 --batch-size 256 --seed 0 --split-seed 0 --val-per-class 20 --lr 0.16 --wd 0.0005 --smoothing 0.0 --cutout 16 --cutmix 0.5 --ema 0.996 --rho 0.5 --eta 0.01 --drop-path 0.15 --flip

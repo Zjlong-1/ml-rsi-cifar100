@@ -1,0 +1,14 @@
+{
+  "epochs": 240,
+  "steps": 40320,
+  "internal_checks": 49,
+  "seconds": 1133.35,
+  "parameters": 12519668,
+  "export_max_error": 6.67572021484375e-06,
+  "single_image_max_error": 9.5367431640625e-07,
+  "selected_epoch": 175,
+  "selected_step": 29400,
+  "selected_val_loss": 0.7130848169326782,
+  "selected_val_acc": 0.7985000610351562,
+  "selected_clean_train_acc": 0.9890000224113464
+}

@@ -1,0 +1,1 @@
+python -u src/fit_r7.py --out-dir /out --epochs 240 --val-per-class 0 --select last --seed 4 --depths 2 3 6 2 --drop-path 0.16 && python -u src/pack_r7.py --out-dir /out --margin 2.5

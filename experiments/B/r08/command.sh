@@ -1,0 +1,1 @@
+PYTHONPATH=src python -u -c 'from fit_r2 import main; from hybrid_r7 import HybridResNet; main(network_cls=HybridResNet)' --out-dir /out --epochs 240 --batch-size 256 --depths 2 3 6 2 --drop-path 0.16 --seed 5 --val-per-class 0 --select last && python -u src/pack_r8.py --out-dir /out --margin 2.5

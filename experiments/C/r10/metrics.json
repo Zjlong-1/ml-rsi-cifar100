@@ -1,0 +1,45 @@
+{
+  "epochs": 0,
+  "internal_checks": 0,
+  "selected_step": 0,
+  "selected_epoch": 0,
+  "seed": 0,
+  "source_rounds": [
+    5,
+    6,
+    9
+  ],
+  "source_epochs": [
+    295,
+    285,
+    295
+  ],
+  "first_exit": 0.8,
+  "pair_exit": 0.55,
+  "selection": "fixed hard-branch six-view mean",
+  "diagnostic_only": "training pool subset, no independent validation",
+  "diagnostic_n": 500,
+  "exit_counts": [
+    409,
+    48,
+    43
+  ],
+  "mean_views": 1.526,
+  "W": 6,
+  "L": 2,
+  "hard_correct_r7": 22,
+  "hard_correct_r10": 26,
+  "nll_r7": 0.2885591685771942,
+  "nll_r10": 0.281985342502594,
+  "model_bytes": 259848149,
+  "export_max_diff": 1.0013580322265625e-05,
+  "reference_max_diff": 9.5367431640625e-07,
+  "single_max_diff": 3.337860107421875e-06,
+  "shuffled_max_diff": 9.5367431640625e-07,
+  "cpu_seconds_r7": 5.1052394970320165,
+  "cpu_seconds_r9": 7.596936594985891,
+  "cpu_seconds_r10": 6.352360032033175,
+  "cpu_relative_r7": 1.2442824740594804,
+  "cpu_relative_r9": 0.836173890963608,
+  "cpu_linear_10000": 127.0472006406635
+}

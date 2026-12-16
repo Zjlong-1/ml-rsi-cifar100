@@ -1,0 +1,16 @@
+{
+  "job": "course06-t16-b0aec43c2324d6bfbff1",
+  "arm": "B",
+  "sha256": "78325225035a6f813cc5fa4dfc88ffc72f90843189c5392f15474f7b975b27c4",
+  "effective_runner_sha256": "901f2bc4031ffa3d43a1bfd6901ffcec361d0a77f9ca6f56dfe86840ee7466f1",
+  "started": "2026-12-16T22:05:57+0800",
+  "finished": "2026-12-16T22:07:25+0800",
+  "result": {
+    "ok": true,
+    "score": 0.8544,
+    "correct": 8544,
+    "total": 10000,
+    "inference_seconds": 86.3,
+    "eval_seconds": 87.53
+  }
+}

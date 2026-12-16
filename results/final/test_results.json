@@ -1,0 +1,41 @@
+{
+  "A": {
+    "score": 0.6201,
+    "correct": 6201,
+    "total": 10000,
+    "inference_s": 3.98,
+    "timestamp": "2026-12-16T22:05:57+0800",
+    "sha256": "3860dae360cdd31502c3992d687d4f79afc9650f8c7c93e32ac8e874921d9df2",
+    "effective_runner_sha256": "901f2bc4031ffa3d43a1bfd6901ffcec361d0a77f9ca6f56dfe86840ee7466f1",
+    "job_id": "course06-t16-123a166eeca81dffe8ce",
+    "wall_limit_s": 300,
+    "cpu_limit_s": 4800,
+    "threads": 16
+  },
+  "7d5fe5a124c1914f": {
+    "score": 0.8544,
+    "correct": 8544,
+    "total": 10000,
+    "inference_s": 86.3,
+    "timestamp": "2026-12-16T22:07:25+0800",
+    "sha256": "78325225035a6f813cc5fa4dfc88ffc72f90843189c5392f15474f7b975b27c4",
+    "effective_runner_sha256": "901f2bc4031ffa3d43a1bfd6901ffcec361d0a77f9ca6f56dfe86840ee7466f1",
+    "job_id": "course06-t16-b0aec43c2324d6bfbff1",
+    "wall_limit_s": 300,
+    "cpu_limit_s": 4800,
+    "threads": 16
+  },
+  "2de32c70a475d0a3": {
+    "score": 0.8551,
+    "correct": 8551,
+    "total": 10000,
+    "inference_s": 40.01,
+    "timestamp": "2026-12-16T22:08:08+0800",
+    "sha256": "adf918a577f232c1ef87b869d44d3f8eea6da5ad66f9e317262845fbafdaffdf",
+    "effective_runner_sha256": "901f2bc4031ffa3d43a1bfd6901ffcec361d0a77f9ca6f56dfe86840ee7466f1",
+    "job_id": "course06-t16-796008c2771e9942f8ca",
+    "wall_limit_s": 300,
+    "cpu_limit_s": 4800,
+    "threads": 16
+  }
+}

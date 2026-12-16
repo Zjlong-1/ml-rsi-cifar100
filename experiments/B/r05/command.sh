@@ -1,0 +1,1 @@
+python -u src/fit_r2.py --out-dir /out --epochs 240 --seed 2 --val-per-class 0 --select last --depths 2 3 6 2 --drop-path 0.16 && python -u src/pack_r4.py --out-dir /out --prior runs/r2/ema.pt runs/r3/ema.pt runs/r4/ema.pt

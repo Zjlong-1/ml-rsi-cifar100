@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="260" viewBox="0 0 940 260" role="img" aria-label="两组各轮外层验证准确率，第五轮后 C 组反思。第十轮 B 组为 85.64%，C 组为 85.02%。">
+<title>第 1 至 10 轮外层验证准确率</title>
+<style>text {font: 14px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#425765}</style>
+<rect width="940" height="260" rx="10" fill="#ffffff"/>
+<g transform="translate(0 14)">
+<circle cx="78" cy="10" r="5" fill="#26539a"/>
+<text x="91" y="15" style="fill:#26539a;font-weight:700">B 组 · 固定流程</text>
+<path d="M225 4l6 6 -6 6 -6 -6z" fill="#007561"/>
+<text x="238" y="15" style="fill:#007561;font-weight:700">C 组 · 第 5 轮后反思</text>
+<text x="860" y="225" text-anchor="middle">评测轮次</text>
+<rect x="438" y="23" width="490" height="178" fill="#f2f8f6"/>
+<g stroke="#d7e2e3"><path d="M62 25H918 M62 69H918 M62 113H918 M62 157H918 M62 201H918"/></g>
+<g text-anchor="end"><text x="51" y="30">86%</text><text x="51" y="74">84%</text><text x="51" y="118">82%</text><text x="51" y="162">80%</text><text x="51" y="206">78%</text></g>
+<path d="M438 23V201" stroke="#b2874c" stroke-dasharray="5 4"/><text x="449" y="15">C 组开始使用反思后形成的 Skill</text>
+<g id="data"><text text-anchor="middle" x="78" y="225">1</text>
+<text text-anchor="middle" x="158" y="225">2</text>
+<text text-anchor="middle" x="238" y="225">3</text>
+<text text-anchor="middle" x="318" y="225">4</text>
+<text text-anchor="middle" x="398" y="225">5</text>
+<text text-anchor="middle" x="478" y="225">6</text>
+<text text-anchor="middle" x="558" y="225">7</text>
+<text text-anchor="middle" x="638" y="225">8</text>
+<text text-anchor="middle" x="718" y="225">9</text>
+<text text-anchor="middle" x="798" y="225">10</text>
+<polyline fill="none" stroke="#26539a" stroke-width="2.6" points="78,134.56 158,101.12 238,94.96 318,77.36 398,61.96 478,56.68 558,48.32 638,35.12 718,36.0 798,32.92"/>
+<circle cx="78" cy="134.56" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 1 轮 81.02%</title></circle>
+<circle cx="158" cy="101.12" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 2 轮 82.54%</title></circle>
+<circle cx="238" cy="94.96" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 3 轮 82.82%</title></circle>
+<circle cx="318" cy="77.36" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 4 轮 83.62%</title></circle>
+<circle cx="398" cy="61.96" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 5 轮 84.32%</title></circle>
+<circle cx="478" cy="56.68" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 6 轮 84.56%</title></circle>
+<circle cx="558" cy="48.32" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 7 轮 84.94%</title></circle>
+<circle cx="638" cy="35.12" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 8 轮 85.54%</title></circle>
+<circle cx="718" cy="36.0" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 9 轮 85.50%</title></circle>
+<circle cx="798" cy="32.92" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 10 轮 85.64%</title></circle>
+<text x="812" y="36.92" style="fill:#26539a;font-weight:700">B　85.64%</text>
+<polyline fill="none" stroke="#007561" stroke-width="2.6" points="78,182.52 158,131.04 238,117.4 318,90.56 398,54.04 478,60.64 558,50.52 638,153.92 718,58.44 798,46.56"/>
+<path d="M78 182.52m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 1 轮 78.84%</title></path>
+<path d="M158 131.04m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 2 轮 81.18%</title></path>
+<path d="M238 117.4m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 3 轮 81.80%</title></path>
+<path d="M318 90.56m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 4 轮 83.02%</title></path>
+<path d="M398 54.04m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 5 轮 84.68%</title></path>
+<path d="M478 60.64m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 6 轮 84.38%</title></path>
+<path d="M558 50.52m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 7 轮 84.84%</title></path>
+<path d="M638 153.92m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 8 轮 80.14%</title></path>
+<path d="M718 58.44m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 9 轮 84.48%</title></path>
+<path d="M798 46.56m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 10 轮 85.02%</title></path>
+<text x="812" y="57.56" style="fill:#007561;font-weight:700">C　85.02%</text></g></g>
+</svg>

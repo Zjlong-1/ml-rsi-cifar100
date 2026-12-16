@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CIFAR-100 · 三组隐藏测试结果</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#142f38;font:16px/1.62 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1060px;margin:24px auto;padding:32px 45px;background:white;border-top:6px solid #14675b}header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;letter-spacing:.06em;color:#47636e}h1{font-size:clamp(23px,4vw,36px);line-height:1.35;margin:21px 0 7px;letter-spacing:-.02em}h2{font-size:19px;margin:25px 0 9px}p{margin:8px 0}strong,.c{color:#006557}.b{color:#26539a}.sub{font-size:14px;color:#51666f}section{overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:15px;white-space:nowrap}td,th{padding:11px 10px;border-bottom:1px solid #dbe6e5}th{font-size:13px;background:#f0f5f4;color:#45616a}th:first-child,td:first-child{text-align:left}td:first-child,.test{font-weight:bold}td.test{font-size:18px}figure{margin:5px 0}svg{width:100%;display:block;min-width:620px}text{font-family:inherit;font-size:13px;fill:#51666f}aside{border-left:3px solid #15816d;background:#eff7f5;padding:10px 16px;margin:16px 0}footer{border-top:1px solid #c9d8db;padding-top:12px;margin-top:18px;color:#53686f;font-size:13px}a{color:#126656}a+a{margin-left:14px}@media(max-width:660px){main{margin:0;padding:20px 16px}}@media print{body{background:white;font-size:13px}main{padding:0;margin:0;max-width:none}td,th{padding:7px}section{overflow:visible}a{display:none}h2{margin-top:12px}h1{font-size:25px}}
+</style>
+<main>
+<header><b>ML-RSI　/　COURSE06　/　CIFAR-100</b><span>2026 年 12 月 16 日　·　GPT-6.3-Astra Max</span></header>
+<h1>隐藏测试中，C 组比 B 组多答对 7 张</h1>
+<p>两组相对 SmallCNN 均提高超过 23 个百分点。C 组准确率高出 B 组 <strong>0.07 个百分点</strong>，本次推理少用 <strong>46.29 秒</strong>。</p>
+<h2>冻结模型的统一评测</h2>
+<section><table>
+<thead><tr><th>组别与方案</th><th>入选轮次</th><th>外层验证</th><th>隐藏测试</th><th>答对 / 10,000</th><th>较 A 提升</th><th>推理用时</th></tr></thead>
+<tbody>
+<tr><td>A　SmallCNN</td><td>初始</td><td>61.60%</td><td class="test">62.01%</td><td>6,201</td><td>—</td><td>3.98 秒</td></tr>
+<tr><td class="b">B　固定流程</td><td>第 10 轮</td><td>85.64%</td><td class="test b">85.44%</td><td>8,544</td><td>+23.43 个百分点</td><td>86.30 秒</td></tr>
+<tr><td class="c">C　第 5 轮后反思</td><td>第 10 轮</td><td>85.02%</td><td class="test c">85.51%</td><td>8,551</td><td>+23.50 个百分点</td><td>40.01 秒</td></tr>
+</tbody></table></section>
+<p class="sub">三组在同一台 A100 主机使用 CPU 推理，16 线程，每批 512 张，指标为 top-1 准确率。用时为评分器单次记录，包含模型加载，不含网络传输和训练。</p>
+<h2>十轮外层验证　<span class="sub">5,000 张图　·　<span class="b">● B 组</span>　<span class="c">◆ C 组</span></span></h2>
+<figure><section>
+<svg viewBox="0 0 940 243" role="img" aria-label="两组各轮外层验证准确率，第五轮后 C 组反思。第十轮 B 组为 85.64%，C 组为 85.02%。">
+<rect x="438" y="23" width="490" height="178" fill="#f2f8f6"/>
+<g stroke="#d7e2e3"><path d="M62 25H918 M62 69H918 M62 113H918 M62 157H918 M62 201H918"/></g>
+<g text-anchor="end"><text x="51" y="30">86%</text><text x="51" y="74">84%</text><text x="51" y="118">82%</text><text x="51" y="162">80%</text><text x="51" y="206">78%</text></g>
+<path d="M438 23V201" stroke="#b2874c" stroke-dasharray="5 4"/><text x="449" y="15">C 组开始使用反思后形成的 Skill</text>
+<g id="data"><text text-anchor="middle" x="78" y="225">1</text>
+<text text-anchor="middle" x="158" y="225">2</text>
+<text text-anchor="middle" x="238" y="225">3</text>
+<text text-anchor="middle" x="318" y="225">4</text>
+<text text-anchor="middle" x="398" y="225">5</text>
+<text text-anchor="middle" x="478" y="225">6</text>
+<text text-anchor="middle" x="558" y="225">7</text>
+<text text-anchor="middle" x="638" y="225">8</text>
+<text text-anchor="middle" x="718" y="225">9</text>
+<text text-anchor="middle" x="798" y="225">10</text>
+<polyline fill="none" stroke="#26539a" stroke-width="2.6" points="78,134.56 158,101.12 238,94.96 318,77.36 398,61.96 478,56.68 558,48.32 638,35.12 718,36.0 798,32.92"/>
+<circle cx="78" cy="134.56" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 1 轮 81.02%</title></circle>
+<circle cx="158" cy="101.12" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 2 轮 82.54%</title></circle>
+<circle cx="238" cy="94.96" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 3 轮 82.82%</title></circle>
+<circle cx="318" cy="77.36" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 4 轮 83.62%</title></circle>
+<circle cx="398" cy="61.96" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 5 轮 84.32%</title></circle>
+<circle cx="478" cy="56.68" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 6 轮 84.56%</title></circle>
+<circle cx="558" cy="48.32" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 7 轮 84.94%</title></circle>
+<circle cx="638" cy="35.12" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 8 轮 85.54%</title></circle>
+<circle cx="718" cy="36.0" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 9 轮 85.50%</title></circle>
+<circle cx="798" cy="32.92" r="4.8" stroke="white" stroke-width="1" fill="#26539a"><title>B 组第 10 轮 85.64%</title></circle>
+<text x="812" y="32.92" style="fill:#26539a;font-weight:700">B　85.64%</text>
+<polyline fill="none" stroke="#007561" stroke-width="2.6" points="78,182.52 158,131.04 238,117.4 318,90.56 398,54.04 478,60.64 558,50.52 638,153.92 718,58.44 798,46.56"/>
+<path d="M78 182.52m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 1 轮 78.84%</title></path>
+<path d="M158 131.04m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 2 轮 81.18%</title></path>
+<path d="M238 117.4m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 3 轮 81.80%</title></path>
+<path d="M318 90.56m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 4 轮 83.02%</title></path>
+<path d="M398 54.04m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 5 轮 84.68%</title></path>
+<path d="M478 60.64m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 6 轮 84.38%</title></path>
+<path d="M558 50.52m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 7 轮 84.84%</title></path>
+<path d="M638 153.92m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 8 轮 80.14%</title></path>
+<path d="M718 58.44m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 9 轮 84.48%</title></path>
+<path d="M798 46.56m0 -6 l6 6 -6 6 -6 -6z" stroke="white" stroke-width="1" fill="#007561"><title>C 组第 10 轮 85.02%</title></path>
+<text x="812" y="57.56" style="fill:#007561;font-weight:700">C　85.02%</text></g></svg>
+</section></figure>
+<aside>第 5 轮到第 10 轮，B 组最佳验证准确率提高 1.32 个百分点，C 组提高 0.34 个百分点。B 在验证集领先，C 在隐藏测试集略高。仅有一对实验，无法据此认定反思策略带来稳定优势。</aside>
+<p class="sub">两组均按外层最高准确率锁定模型，同分取较早轮次。C 的反思在第 5 轮后冻结，第 6 至 10 轮均登记了使用情况。B、C 记录的交互次数分别为 728 和 631，GPU 命令累计用时约为 10.55 和 9.55 小时。B 的用时含第 5 轮故障重建。</p>
+<footer>
+<b>评测口径</b>　首次评测时，A 已完成，B 未返回有效分数。训练池调试图复现实验显示，16 线程累计约 300 个 CPU 秒时，实际仅运行约 24.5 秒。经确认，将本批累计保护调至 4,800 CPU 秒，每份实际用时上限保持 300 秒，三份冻结模型重新统一评测。实际推理代码、权重、样本和评分公式均未改动，A 两次均答对 6,201 张。<br>
+<b>过程记录</b>　B 第 5 轮外层评分超时后，按原方案重建并仅计一次有效成绩，原权重未保留。外层评分等待上限由 180 秒调整为 900 秒。第 6 轮起两组可各用一张 3090 并行训练。<br>
+<a href="三组隐藏测试.csv">三组结果表</a><a href="selection.json">模型锁定清单</a><a href="test_results.json">评分归档</a><a href="cpu_guard.diff">本批时限调整</a>
+</footer>
+</main></html>

@@ -1,0 +1,37 @@
+{
+  "epochs": 240,
+  "steps": 42240,
+  "internal_checks": 0,
+  "seconds": 4410.19,
+  "parameters": 97318136,
+  "export_max_error": 1.9073486328125e-06,
+  "single_image_max_error": 1.430511474609375e-06,
+  "selected_epoch": 240,
+  "selected_step": 42240,
+  "selected_val_loss": null,
+  "selected_val_acc": null,
+  "selected_clean_train_acc": 0.999000072479248,
+  "new_member_parameters": 19651924,
+  "ensemble_members": 6,
+  "model_mib": 243.959,
+  "probe_full_count": 0,
+  "probe_count": 13,
+  "ensemble": {
+    "prior": [
+      "runs/r3/ema.pt",
+      "runs/r4/ema.pt",
+      "runs/r5/ema.pt",
+      "runs/r7/ema.pt",
+      "runs/r6/ema.pt"
+    ],
+    "new_member": "ema.pt",
+    "first_pass": [
+      "runs/r3/ema.pt",
+      "runs/r6/ema.pt"
+    ],
+    "margin": 2.5,
+    "full_pass": "disagreement or mean top-two gap below margin, equal logits of all six members and flips",
+    "normalization": "per checkpoint",
+    "storage": "FP32 gate members, FP16 auxiliary conv weights with >=32768 elements, FP32 inference"
+  }
+}

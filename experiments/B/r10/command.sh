@@ -1,0 +1,1 @@
+sh src/run_r10.sh

@@ -1,0 +1,1 @@
+python -u src/round1.py --out-dir /out --epochs 200 --batch-size 256 --seed 0 --split-seed 0 --val-per-class 20 --lr 0.16 --wd 0.0005 --smoothing 0.1 --cutout 16 --ema 0.996 --flip

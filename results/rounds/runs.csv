@@ -1,0 +1,3 @@
+﻿model,arm,run,rounds,chosen,requests,compute_s,gpu_s,failed_attempts,outer_scores,pending_round,skill_call,tokens_reported_calls,ai_measured_calls,ai_s,total_tokens,adapter,best5,best10,post_gain_pp,gain_vs_A_pp,test,test_gain_vs_A_pp
+gpt-6.3-astra,B,7d5fe5a124c1914f,10,10,728,38449.691,37971.774,1,10,,,728,728,16011.794,15192021,codex-max,0.8432,0.8564,1.32,24.04,0.8544,23.43
+gpt-6.3-astra,C,2de32c70a475d0a3,10,10,631,35626.283,34379.578,2,10,,21,631,631,17120.599,15601572,codex-max,0.8468,0.8502,0.34,23.42,0.8551,23.5
